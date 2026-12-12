@@ -41,7 +41,7 @@ Entra en la **[página de descarga](../../releases/latest)** y descarga el fiche
 
 Los dos ficheros «Source code» de cada versión los añade GitHub de forma automática y solo contienen esta página: no hace falta descargarlos.
 
-**Se mantiene al día solo:** una vez instalado, el programa comprueba cada día, la primera vez que se abre, si hay una versión nueva aquí. Si la hay, la avisa en Inicio y, con «Poner al día…», se descarga, se comprueba con su huella y se instala, sin tener que volver a esta página.
+**Se mantiene al día solo:** una vez instalado, el programa comprueba, cada vez que se abre, si hay una versión nueva aquí. Si la hay, lo avisa antes de entrar y, con «Poner al día», se descarga, se comprueba con su huella y se instala, sin tener que volver a esta página.
 
 ## Cómo se instala
 
